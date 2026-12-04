@@ -1,11 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="assets/banner.gif" width="260" alt="Cat in water: its not that deep" />
+  <img src="https://i.pinimg.com/originals/6c/4a/78/6c4a78a3a73344e78a10199dc9c8ecc4.gif" width="100%" alt="Blue cybercore pixel art banner" />
   <br />
-  <sub>GIF by sillynub</sub>
+  <sub>"G H O S T alt" by <a href="http://echoesfromtheruins.tumblr.com/post/156027526113/memory-dealerg-h-o-s-t-alt">memory-dealer</a></sub>
 </p>
 
-<h1 align="center">Hey twin, I'm Shawn</h1>
+<h1 align="center">Hey, I'm Shawn 👋</h1>
 
 <p align="center">
   <a href="https://github.com/Shawn-Ben">
