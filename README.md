@@ -2,14 +2,15 @@
 <p align="center">
   <img src="https://i.pinimg.com/originals/6c/4a/78/6c4a78a3a73344e78a10199dc9c8ecc4.gif" width="100%" alt="Blue cybercore pixel art banner" />
   <br />
+  <sub>"G H O S T alt" by <a href="http://echoesfromtheruins.tumblr.com/post/156027526113/memory-dealerg-h-o-s-t-alt">memory-dealer</a></sub>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=26&duration=2200&pause=99999&color=60A5FA&center=true&vCenter=true&repeat=false&width=720&height=60&lines=HEY,+I'M+SHAWN" alt="Hey, I'm Shawn" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=26&duration=2200&pause=99999&color=60A5FA&center=true&vCenter=true&repeat=false&width=720&height=60&lines=HEY,+I'M+SHAWN+%3C3" alt="Hey, I'm Shawn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=1200&color=93C5FD&center=true&vCenter=true&width=560&lines=%3E+web+dev+in+the+making_;%3E+building+Doo+-+to-do+%2B+calendar+PWA_;%3E+team+projects:+POS+%2F%2F+Tara,+G!_" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=1200&color=93C5FD&center=true&vCenter=true&width=560&lines=%3E+CS+Student+(Counter+Strike)_;%3E+Gege_;%3E+Poya+na+doh_" alt="Typing intro" />
 </p>
 
 <p align="center">
