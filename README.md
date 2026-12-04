@@ -5,7 +5,7 @@
   <sub>GIF by sillynub</sub>
 </p>
 
-<h1 align="center">Hey, I'm Shawn 👋</h1>
+<h1 align="center">Hey twin, I'm Shawn</h1>
 
 <p align="center">
   <a href="https://github.com/Shawn-Ben">
