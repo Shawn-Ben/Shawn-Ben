@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Shawn-Ben">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7F5AF0&center=true&vCenter=true&width=480&lines=Web+dev+in+the+making+%F0%9F%9B%A0%EF%B8%8F;Building+Doo+%E2%80%94+to-do+%2B+calendar+PWA;Team+projects+%E2%80%A2+POS+%E2%80%A2+Tara%2C+G!" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=480&lines=Web+dev+in+the+making+%F0%9F%9B%A0%EF%B8%8F;Building+Doo+%E2%80%94+to-do+%2B+calendar+PWA;Team+projects+%E2%80%A2+POS+%E2%80%A2+Tara%2C+G!" alt="Typing intro" />
   </a>
 </p>
 
