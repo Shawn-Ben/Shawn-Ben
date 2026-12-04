@@ -1,7 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1931,100:1e3a8a&height=180&section=header&text=Hey,%20I'm%20Shawn%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="assets/banner.gif" width="260" alt="Cat in water: its not that deep" />
+  <br />
+  <sub>GIF by sillynub</sub>
 </p>
+
+<h1 align="center">Hey, I'm Shawn 👋</h1>
 
 <p align="center">
   <a href="https://github.com/Shawn-Ben">
