@@ -40,19 +40,19 @@
 
 <table align="center">
   <tr>
-    <td><img src="https://img.shields.io/badge/%E2%96%A0_DOO-1E3A8A?style=for-the-badge" height="28" /></td>
+    <td width="190"><img src="https://img.shields.io/badge/%E2%96%A0_DOO-1E3A8A?style=for-the-badge" height="28" /></td>
     <td><code>to-do + calendar PWA I'm building, deployed on Vercel</code></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/MarkStock-it/POS---SYSTEM-"><img src="https://img.shields.io/badge/%E2%96%A0_POS_SYSTEM-1E3A8A?style=for-the-badge" height="28" /></a></td>
+    <td width="190"><a href="https://github.com/MarkStock-it/POS---SYSTEM-"><img src="https://img.shields.io/badge/%E2%96%A0_POS_SYSTEM-1E3A8A?style=for-the-badge" height="28" /></a></td>
     <td><code>retail POS w/ barcode + QR scanning, backend + DB, phone-friendly [contributor]</code></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/DustyAdri/TaraG"><img src="https://img.shields.io/badge/%E2%96%A0_TARA,_G!-1E3A8A?style=for-the-badge" height="28" /></a></td>
+    <td width="190"><a href="https://github.com/DustyAdri/TaraG"><img src="https://img.shields.io/badge/%E2%96%A0_TARA,_G!-1E3A8A?style=for-the-badge" height="28" /></a></td>
     <td><code>AI-powered group sinking-fund app for shared travel savings [contributor]</code></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Shawn-Ben/ITCWebsite_Sabas.github.io"><img src="https://img.shields.io/badge/%E2%96%A0_ITC_WEBSITE-1E3A8A?style=for-the-badge" height="28" /></a></td>
+    <td width="190"><a href="https://github.com/Shawn-Ben/ITCWebsite_Sabas.github.io"><img src="https://img.shields.io/badge/%E2%96%A0_ITC_WEBSITE-1E3A8A?style=for-the-badge" height="28" /></a></td>
     <td><code>school web project</code></td>
   </tr>
 </table>
